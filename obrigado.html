@@ -1,0 +1,112 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Compra confirmada · Bora Brincar!</title>
+<link rel="preload" href="fonts/fredoka-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Fredoka;src:url(fonts/fredoka-latin.woff2) format("woff2");font-weight:400 700;font-display:swap}
+@font-face{font-family:Nunito;src:url(fonts/nunito-latin.woff2) format("woff2");font-weight:400 800;font-display:swap}
+:root{--papel:#FFF8EC;--branco:#fff;--tinta:#26332D;--suave:#5B6860;--linha:#E4D9C5;
+--laranja:#EC6F14;--laranja-f:#F58A2E;--laranja-c:#FFE6D0;--verde:#2F6B4F;--verde-f:#3F8A66;--verde-c:#DDF0E4;
+--amarelo:#B98200;--amarelo-f:#FFC93C;--amarelo-c:#FFF1C2;--ceu:#1F7FB5;--ceu-f:#62BCEA;--ceu-c:#DFF1FB;
+--coral:#D9455C;--coral-f:#F47A8C;--coral-c:#FDE2E6;--lilas:#6A57D1;--lilas-f:#9C8DEE;--lilas-c:#EAE6FC}
+.k-laranja{--c:var(--laranja);--cf:var(--laranja-f);--cc:var(--laranja-c)}.f-laranja{fill:var(--laranja-f)}.k-verde{--c:var(--verde);--cf:var(--verde-f);--cc:var(--verde-c)}.f-verde{fill:var(--verde-f)}.k-amarelo{--c:var(--amarelo);--cf:var(--amarelo-f);--cc:var(--amarelo-c)}.f-amarelo{fill:var(--amarelo-f)}.k-ceu{--c:var(--ceu);--cf:var(--ceu-f);--cc:var(--ceu-c)}.f-ceu{fill:var(--ceu-f)}.k-coral{--c:var(--coral);--cf:var(--coral-f);--cc:var(--coral-c)}.f-coral{fill:var(--coral-f)}.k-lilas{--c:var(--lilas);--cf:var(--lilas-f);--cc:var(--lilas-c)}.f-lilas{fill:var(--lilas-f)}
+*{box-sizing:border-box}
+body{margin:0;font-family:Nunito,system-ui,Arial,sans-serif;font-size:17px;line-height:1.5;color:var(--tinta);background:var(--papel);font-weight:500}
+h1,h2,h3{font-family:Fredoka,Nunito,sans-serif;font-weight:600;line-height:1.1;margin:0}
+img{max-width:100%;height:auto;display:block}p{margin:0 0 14px}b{font-weight:800}
+.w{max-width:920px;margin:0 auto;padding:0 20px}
+.ok{background:var(--verde);color:#fff;text-align:center;font-size:15px;font-weight:800;padding:10px 14px}
+.ok span{display:inline-flex;width:22px;height:22px;border-radius:50%;background:#fff;color:var(--verde);align-items:center;justify-content:center;font-size:14px;margin-right:8px;vertical-align:-3px}
+.logo{font-family:Fredoka;font-weight:700;white-space:nowrap;display:inline-block;line-height:1;font-size:26px}
+.logo i{font-style:normal;display:inline-block;color:var(--lc,var(--tinta))}.logo .esp{width:.28em}
+section{padding:44px 0}.centro{text-align:center}
+.olho{display:inline-block;font-family:Fredoka;font-weight:600;font-size:13px;letter-spacing:.8px;text-transform:uppercase;color:#fff;background:var(--cf,var(--laranja-f));border-radius:99px;padding:5px 16px;margin-bottom:12px}
+h1{font-size:clamp(30px,6vw,46px);margin:14px 0}h1 em,h2 em{font-style:normal;color:var(--laranja)}
+h2{font-size:clamp(25px,5vw,34px);color:var(--verde);margin-bottom:12px}
+.lead{font-size:19px;font-weight:600;max-width:680px;margin-left:auto;margin-right:auto}
+.btn{display:inline-block;font-family:Fredoka;font-weight:600;font-size:21px;color:#fff;background:var(--verde-f);border:2.5px solid var(--tinta);border-radius:99px;padding:17px 30px;text-decoration:none;box-shadow:4px 4px 0 var(--tinta);text-align:center;width:100%;max-width:480px;transition:transform .12s,box-shadow .12s}
+.btn:hover,.btn:active{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--tinta)}
+.nao{display:block;margin:18px auto 0;font-weight:800;font-size:15.5px;color:var(--suave);text-decoration:underline;width:fit-content;padding:8px}
+.preco{font-family:Fredoka;font-weight:700;font-size:56px;line-height:1;color:var(--tinta);display:block}.preco small{font-size:.42em;vertical-align:top;margin:0 2px;position:relative;top:.25em}
+.unico{font-weight:800;color:var(--suave);font-size:14.5px;margin:4px 0 16px}
+.micro{font-size:14px;color:var(--suave);font-weight:700;margin:14px auto 0;max-width:520px}
+.topo{padding:26px 0 40px}
+.leque{position:relative;height:400px;max-width:520px;margin:26px auto 30px}
+.leque img{position:absolute;width:50%;border:2.5px solid var(--tinta);border-radius:12px;box-shadow:6px 6px 0 var(--tinta);background:#fff}
+.leque img:nth-child(1){left:0;top:36px;transform:rotate(-8deg)}
+.leque img:nth-child(2){right:0;top:22px;transform:rotate(7deg)}
+.leque img:nth-child(3){left:25%;top:0;transform:rotate(-1deg);z-index:2}
+.leque .pipa{position:absolute;width:74px;right:-8px;top:-26px;z-index:3;transform:rotate(14deg)}
+.faixa{background:var(--branco);border-top:2.5px solid var(--tinta);border-bottom:2.5px solid var(--tinta)}
+.g4{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:22px}
+.oca{background:var(--cc);border:2.5px solid var(--tinta);border-radius:20px;padding:18px 14px;text-align:center}
+.oca b{font-family:Fredoka;font-weight:600;font-size:19px;display:block;line-height:1.15;margin:8px 0 4px}.oca span{font-size:15px;line-height:1.35;display:block}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px}
+.item{display:flex;gap:14px;align-items:center;background:var(--cc);border:2px solid var(--c);border-radius:18px;padding:14px 16px;text-align:left}
+.item svg{flex:none}.item b{font-family:Fredoka;font-weight:600;font-size:18.5px;display:block;line-height:1.15}.item span{font-size:15px;line-height:1.35;display:block}
+.rolo{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:10px 20px 18px;margin-top:16px;-webkit-overflow-scrolling:touch}
+.rolo figure{flex:none;width:min(68vw,270px);margin:0 auto;scroll-snap-align:center}
+.rolo img{border-radius:12px;border:2.5px solid var(--tinta);background:#fff;width:100%}
+.rolo figcaption{font-weight:800;font-size:14.5px;text-align:center;margin-top:8px}
+.nota{background:var(--amarelo-c);border:2.5px solid var(--tinta);border-radius:22px;padding:20px 22px;box-shadow:5px 5px 0 var(--tinta);max-width:760px;margin:0 auto;text-align:left}
+.nota h3{font-size:22px;margin-bottom:8px}.nota p:last-child{margin:0}
+.oferta{background:var(--ceu-f)}
+.caixa{background:var(--papel);border:3px solid var(--tinta);border-radius:28px;box-shadow:8px 8px 0 var(--tinta);max-width:600px;margin:0 auto;padding:28px 24px;text-align:center}
+.caixa ul{list-style:none;padding:0;margin:16px 0;text-align:left}
+.caixa li{padding:8px 0 8px 34px;position:relative;border-bottom:1.5px dashed var(--linha);font-weight:700}
+.caixa li::before{content:"✓";position:absolute;left:0;top:7px;width:23px;height:23px;border-radius:50%;background:var(--verde-f);color:#fff;font-weight:800;font-size:14px;display:flex;align-items:center;justify-content:center}
+.selos{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:16px}
+.selos span{font-size:13px;font-weight:800;border:2px solid var(--tinta);border-radius:99px;padding:4px 12px;background:var(--branco)}
+.passo{background:var(--branco);border:2.5px solid var(--tinta);border-radius:22px;padding:20px;display:flex;gap:16px;align-items:flex-start;text-align:left;margin-bottom:14px}
+.passo .n{flex:none;font-family:Fredoka;font-weight:700;font-size:24px;width:46px;height:46px;border-radius:50%;background:var(--cf);border:2.5px solid var(--tinta);display:flex;align-items:center;justify-content:center}
+.passo h3{font-size:20px;margin-bottom:5px}.passo p{margin:0;font-size:16px}
+.festa{width:110px;margin:0 auto 6px}
+.ajuda{background:var(--ceu-c);border:2px solid var(--ceu);border-radius:18px;padding:16px 18px;text-align:left;margin-top:8px}
+.ajuda p:last-child{margin:0}.ajuda a{color:var(--tinta);font-weight:800}
+footer{background:var(--tinta);color:#D8DED9;font-size:13.5px;padding:28px 0;text-align:center;line-height:1.6}
+footer a{color:#fff}footer p{max-width:760px;margin:0 auto 10px}
+@media(max-width:760px){section{padding:36px 0}.topo{padding-top:20px}.g4{grid-template-columns:1fr 1fr}.g2{grid-template-columns:1fr}
+ .leque{height:76vw;max-height:400px}.leque .pipa{width:58px;right:0;top:-18px}.caixa{padding:24px 18px;box-shadow:5px 5px 0 var(--tinta)}.preco{font-size:50px}.btn{font-size:19px;padding:16px 18px}}
+</style></head><body>
+<div class="ok"><span>✓</span>Compra confirmada</div>
+<header class="topo"><div class="w centro">
+  <div class="festa"><svg class="pipa " viewBox="0 0 120 178" fill="none" stroke="var(--tinta)" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M60 128q-16 11 -3 22q13 10 -1 22" />
+  <path d="M52 143l-11 -5l2 11zM52 143l10 6l-1 -11z" fill="var(--coral-f)"/>
+  <path d="M59 163l-11 -3l3 10zM59 163l11 4l-3 -10z" fill="var(--ceu-f)"/>
+  <path d="M60 6L12 62H60z" fill="var(--laranja-f)"/><path d="M60 6L108 62H60z" fill="var(--amarelo-f)"/>
+  <path d="M12 62L60 128V62z" fill="var(--amarelo-f)"/><path d="M108 62L60 128V62z" fill="var(--laranja-f)"/>
+  <path d="M60 6L108 62L60 128L12 62z"/>
+  <path d="M41 54q6 -6 12 0M67 54q6 -6 12 0" fill="none"/>
+  <path d="M51 68q9 9 18 0" />
+  <circle cx="37" cy="64" r="4.5" fill="var(--coral-f)" stroke="none" opacity=".75"/><circle cx="83" cy="64" r="4.5" fill="var(--coral-f)" stroke="none" opacity=".75"/>
+</svg></div>
+  <span class="logo "><i style="--lc:var(--laranja);transform:rotate(-5deg)">B</i><i style="--lc:var(--amarelo);transform:rotate(4deg)">o</i><i style="--lc:var(--coral);transform:rotate(-3deg)">r</i><i style="--lc:var(--ceu);transform:rotate(5deg)">a</i><i class="esp"></i><i style="--lc:var(--verde);transform:rotate(-4deg)">B</i><i style="--lc:var(--laranja);transform:rotate(3deg)">r</i><i style="--lc:var(--coral);transform:rotate(-5deg)">i</i><i style="--lc:var(--amarelo);transform:rotate(4deg)">n</i><i style="--lc:var(--ceu);transform:rotate(-3deg)">c</i><i style="--lc:var(--verde);transform:rotate(5deg)">a</i><i style="--lc:var(--laranja);transform:rotate(-4deg)">r</i><i style="--lc:var(--coral);transform:rotate(6deg)">!</i></span>
+  <h1>Deu certo! <em>Bora brincar?</em></h1>
+  <p class="lead">Os arquivos chegam no e-mail que você usou na compra. Costuma levar poucos minutos depois que o pagamento é aprovado.</p>
+</div></header>
+
+<section class="faixa"><div class="w" style="max-width:720px">
+  <div class="centro"><span class="olho k-verde">Seus primeiros 10 minutos</span><h2>Comece por <em>aqui</em></h2></div>
+  <div style="margin-top:22px">
+    <div class="passo k-amarelo"><span class="n">1</span><div><h3>Abra o e-mail e baixe os arquivos</h3><p>Procure por "Bora Brincar". Se não estiver na caixa de entrada, olhe em Spam e em Promoções. Dá para baixar no celular ou no computador.</p></div></div>
+    <div class="passo k-laranja"><span class="n">2</span><div><h3>Leia o arquivo "00 - Comece Aqui"</h3><p>São 4 páginas. Ele mostra para que serve cada arquivo e o que imprimir primeiro: 6 folhas bastam para a primeira semana.</p></div></div>
+    <div class="passo k-coral"><span class="n">3</span><div><h3>Escolha um momento do dia</h3><p>Um só, o mais fácil. Por exemplo: os 20 minutos depois do jantar. Essa passa a ser a "hora de brincar" da casa.</p></div></div>
+    <div class="passo k-ceu"><span class="n">4</span><div><h3>Faça a Carta do Dia 1</h3><p>A primeira missão pede só papel e lápis. Depois de brincar, a criança pinta a primeira casa da trilha.</p></div></div>
+  </div>
+  <div class="ajuda"><p><b>Não recebeu o e-mail?</b> Espere alguns minutos e confira se o endereço digitado na compra está certo. O acesso só é liberado depois que o pagamento é confirmado.</p>
+  <p>Se ainda assim não chegar, escreva para <a href="mailto:contato@SEU-DOMINIO.com.br">contato@SEU-DOMINIO.com.br</a> com o e-mail usado na compra.</p></div>
+</div></section>
+
+<section><div class="w centro" style="max-width:720px">
+  <h2>Sem pressa e <em>sem perfeição</em></h2>
+  <p class="lead">Pulou um dia? Continue de onde parou. O desafio funciona no ritmo da sua casa, e o guia explica o que fazer quando a criança reclama.</p>
+</div></section>
+<footer><div class="w">
+  <p><b>Bora Brincar!</b> Menos telas. Mais infância.</p>
+  <p>Material educativo para organização de hábitos familiares. Não é tratamento nem diagnóstico e não substitui a orientação de pediatra, psicólogo ou outro profissional.</p>
+  <p>Produto digital: nenhum item físico é enviado. Suporte: <a href="mailto:contato@SEU-DOMINIO.com.br">contato@SEU-DOMINIO.com.br</a></p>
+  <p>NOME OU RAZÃO SOCIAL · CPF/CNPJ</p>
+  <p>Este site não é afiliado ao Facebook, ao Instagram ou à Meta Platforms, Inc.</p>
+</div></footer></body></html>

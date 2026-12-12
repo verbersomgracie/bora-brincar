@@ -1,0 +1,262 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bora Brincar! Desafio de 30 dias para reduzir o tempo de tela das crianças</title>
+<meta name="description" content="Um plano prático de 30 dias para ajudar a sua família a reduzir o tempo de telas: guia para os pais, 30 cartas de missão e atividades para imprimir. Para crianças de 4 a 8 anos.">
+<meta property="og:title" content="Bora Brincar! Menos telas. Mais infância.">
+<meta property="og:description" content="30 missões prontas, guia para os pais e atividades para imprimir. Material digital, acesso imediato.">
+<meta property="og:image" content="img/trilha.jpg">
+<link rel="preload" href="fonts/fredoka-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Fredoka;src:url(fonts/fredoka-latin.woff2) format("woff2");font-weight:400 700;font-display:swap}
+@font-face{font-family:Nunito;src:url(fonts/nunito-latin.woff2) format("woff2");font-weight:400 800;font-display:swap}
+:root{--papel:#FFF8EC;--branco:#fff;--tinta:#26332D;--suave:#5B6860;--linha:#E4D9C5;
+--laranja:#EC6F14;--laranja-f:#F58A2E;--laranja-c:#FFE6D0;--verde:#2F6B4F;--verde-f:#3F8A66;--verde-c:#DDF0E4;
+--amarelo:#B98200;--amarelo-f:#FFC93C;--amarelo-c:#FFF1C2;--ceu:#1F7FB5;--ceu-f:#62BCEA;--ceu-c:#DFF1FB;
+--coral:#D9455C;--coral-f:#F47A8C;--coral-c:#FDE2E6;--lilas:#6A57D1;--lilas-f:#9C8DEE;--lilas-c:#EAE6FC}
+.k-laranja{--c:var(--laranja);--cf:var(--laranja-f);--cc:var(--laranja-c)}.f-laranja{fill:var(--laranja-f)}.k-verde{--c:var(--verde);--cf:var(--verde-f);--cc:var(--verde-c)}.f-verde{fill:var(--verde-f)}.k-amarelo{--c:var(--amarelo);--cf:var(--amarelo-f);--cc:var(--amarelo-c)}.f-amarelo{fill:var(--amarelo-f)}.k-ceu{--c:var(--ceu);--cf:var(--ceu-f);--cc:var(--ceu-c)}.f-ceu{fill:var(--ceu-f)}.k-coral{--c:var(--coral);--cf:var(--coral-f);--cc:var(--coral-c)}.f-coral{fill:var(--coral-f)}.k-lilas{--c:var(--lilas);--cf:var(--lilas-f);--cc:var(--lilas-c)}.f-lilas{fill:var(--lilas-f)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Nunito,system-ui,Arial,sans-serif;font-size:17px;line-height:1.5;color:var(--tinta);background:var(--papel);font-weight:500;padding-bottom:76px}
+h1,h2,h3{font-family:Fredoka,Nunito,sans-serif;font-weight:600;line-height:1.1;margin:0}
+img{max-width:100%;height:auto;display:block}p{margin:0 0 14px}b{font-weight:800}
+.w{max-width:1040px;margin:0 auto;padding:0 20px}
+.aviso{background:var(--verde);color:#fff;text-align:center;font-size:13.5px;font-weight:700;padding:7px 12px}
+.logo{font-family:Fredoka;font-weight:700;white-space:nowrap;display:inline-block;line-height:1}
+.logo i{font-style:normal;display:inline-block;color:var(--lc,var(--tinta))}.logo .esp{width:.28em}
+section{padding:54px 0}
+.olho{display:inline-block;font-family:Fredoka;font-weight:600;font-size:13px;letter-spacing:.8px;text-transform:uppercase;color:#fff;background:var(--cf,var(--laranja-f));border-radius:99px;padding:5px 16px;margin-bottom:12px}
+h2{font-size:clamp(27px,5.2vw,40px);color:var(--verde);margin-bottom:14px}h2 em,h1 em{font-style:normal;color:var(--laranja)}
+.lead{font-size:19px;font-weight:600;max-width:720px}
+.centro{text-align:center}.centro .lead{margin-left:auto;margin-right:auto}
+.btn{display:inline-block;font-family:Fredoka;font-weight:600;font-size:20px;color:#fff;background:var(--verde-f);border:2.5px solid var(--tinta);border-radius:99px;padding:15px 30px;text-decoration:none;box-shadow:4px 4px 0 var(--tinta);text-align:center;transition:transform .12s,box-shadow .12s}
+.btn:hover,.btn:active{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--tinta)}
+.btn.g{font-size:22px;padding:18px 36px;width:100%;max-width:460px}
+.preco{font-family:Fredoka;font-weight:700;font-size:58px;line-height:1;color:var(--tinta)}.preco small{font-size:.42em;vertical-align:top;margin:0 2px;position:relative;top:.25em}
+.micro{font-size:14px;color:var(--suave);font-weight:700;margin:12px 0 0}
+/* hero */
+.hero{padding:34px 0 46px;overflow:hidden}
+.hero .g{display:grid;grid-template-columns:1.05fr .95fr;gap:36px;align-items:center}
+.hero .logo{font-size:30px;margin-bottom:16px}
+h1{font-size:clamp(33px,6.4vw,54px);color:var(--tinta);margin-bottom:16px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 22px;padding:0;list-style:none}
+.tags li{font-weight:800;font-size:14px;background:var(--branco);border:2px solid var(--tinta);border-radius:99px;padding:5px 13px}
+.compra{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.compra .pp{line-height:1.1}.compra .pp .sub{display:block;font-size:13.5px;font-weight:800;color:var(--suave)}
+.leque{position:relative;height:440px}
+.leque img{position:absolute;width:56%;border:2.5px solid var(--tinta);border-radius:12px;box-shadow:6px 6px 0 var(--tinta);background:#fff}
+.leque img:nth-child(1){left:0;top:44px;transform:rotate(-8deg)}
+.leque img:nth-child(2){right:0;top:20px;transform:rotate(7deg)}
+.leque img:nth-child(3){left:22%;top:66px;transform:rotate(-1deg);z-index:2}
+.leque .pipa{position:absolute;width:92px;right:-6px;top:-22px;z-index:3;transform:rotate(14deg)}
+/* dores */
+.dores{background:var(--branco);border-top:2.5px solid var(--tinta);border-bottom:2.5px solid var(--tinta)}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:22px 0}
+.dor{background:var(--cc);border:2px solid var(--c);border-radius:18px;padding:16px 18px;font-weight:700;font-size:17.5px;display:flex;gap:12px;align-items:flex-start}
+.dor svg{flex:none}
+.nota{background:var(--amarelo-c);border:2.5px solid var(--tinta);border-radius:22px;padding:22px 24px;box-shadow:5px 5px 0 var(--tinta);max-width:820px;margin:28px auto 0}
+.nota h3{font-size:24px;margin-bottom:8px;color:var(--tinta)}.nota p:last-child{margin:0}
+/* peças */
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:24px}
+.peca{background:var(--cc);border:2.5px solid var(--tinta);border-radius:22px;padding:22px 20px;text-align:center}
+.peca h3{font-size:21px;margin:10px 0 6px}.peca p{margin:0;font-size:16px}
+/* galeria */
+.gal{background:var(--verde);color:#fff;padding-bottom:40px}.gal h2{color:#fff}.gal h2 em{color:var(--amarelo-f)}
+.rolo{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:10px 20px 22px;margin-top:20px;-webkit-overflow-scrolling:touch}
+.rolo figure{flex:none;width:min(72vw,300px);margin:0;scroll-snap-align:center}
+.rolo img{border-radius:12px;border:2.5px solid var(--tinta);background:#fff;width:100%}
+.rolo figcaption{font-weight:800;font-size:14.5px;text-align:center;margin-top:8px}
+.arraste{text-align:center;font-size:13.5px;font-weight:800;opacity:.85;margin:0}
+/* recebe */
+.arqs{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:24px}
+.arq{display:flex;gap:14px;align-items:center;background:var(--cc);border:2px solid var(--c);border-radius:18px;padding:14px 16px}
+.arq svg{flex:none}.arq b{font-family:Fredoka;font-weight:600;font-size:19px;display:block;line-height:1.15}
+.arq span{font-size:15px;line-height:1.35;display:block}.arq i{font-style:normal;font-weight:800;font-size:12.5px;color:var(--c);letter-spacing:.4px}
+.extra{margin-top:16px;background:var(--branco);border:2px dashed var(--tinta);border-radius:18px;padding:14px 18px;font-weight:700;text-align:center}
+/* passos */
+.passos{background:var(--amarelo-c);border-top:2.5px solid var(--tinta);border-bottom:2.5px solid var(--tinta)}
+.passo{background:var(--branco);border:2.5px solid var(--tinta);border-radius:22px;padding:22px 20px;position:relative}
+.passo .n{font-family:Fredoka;font-weight:700;font-size:24px;width:46px;height:46px;border-radius:50%;background:var(--cf);border:2.5px solid var(--tinta);display:flex;align-items:center;justify-content:center;margin-bottom:10px}
+.passo h3{font-size:20px;margin-bottom:6px}.passo p{margin:0;font-size:16px}
+.sem{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:22px}
+.sem div{background:var(--cc);border:2px solid var(--c);border-radius:18px;padding:16px 12px;text-align:center}
+.sem b{font-family:Fredoka;font-weight:600;font-size:17px;display:block;line-height:1.15;margin:6px 0 4px}.sem span{font-size:14px;line-height:1.3;display:block}
+/* para quem */
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:22px}
+.quem{background:var(--cc);border:2.5px solid var(--tinta);border-radius:22px;padding:22px}
+.quem h3{font-size:21px;margin-bottom:10px}.quem ul{margin:0;padding:0;list-style:none}.quem li{padding-left:30px;position:relative;margin-bottom:9px;font-weight:600}
+.quem li::before{content:"";position:absolute;left:0;top:5px;width:16px;height:16px;border-radius:50%;background:var(--cf);border:2px solid var(--tinta)}
+/* oferta */
+.oferta{background:var(--laranja-f)}
+.caixa{background:var(--papel);border:3px solid var(--tinta);border-radius:28px;box-shadow:8px 8px 0 var(--tinta);max-width:640px;margin:0 auto;padding:30px 26px;text-align:center}
+.caixa h2{font-size:30px}.caixa ul{list-style:none;padding:0;margin:18px 0;text-align:left}
+.caixa li{padding:8px 0 8px 34px;position:relative;border-bottom:1.5px dashed var(--linha);font-weight:700}
+.caixa li::before{content:"✓";position:absolute;left:0;top:7px;width:23px;height:23px;border-radius:50%;background:var(--verde-f);color:#fff;font-weight:800;font-size:14px;display:flex;align-items:center;justify-content:center}
+.caixa .unico{font-weight:800;color:var(--suave);font-size:15px;margin:4px 0 18px}
+.selos{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:16px}
+.selos span{font-size:13px;font-weight:800;border:2px solid var(--tinta);border-radius:99px;padding:4px 12px;background:var(--branco)}
+.garantia{display:flex;gap:20px;align-items:center;max-width:720px;margin:34px auto 0;background:var(--branco);border:2.5px solid var(--tinta);border-radius:22px;padding:20px 24px}
+.garantia .sete{flex:none;width:92px;height:92px;border-radius:50%;background:var(--amarelo-f);border:3px solid var(--tinta);display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:Fredoka;font-weight:700;font-size:38px;line-height:.9}
+.garantia .sete small{font-size:13px;letter-spacing:1px}.garantia h3{font-size:21px;margin-bottom:4px}.garantia p{margin:0;font-size:16px}
+/* faq */
+details{background:var(--branco);border:2px solid var(--tinta);border-radius:16px;margin-bottom:10px;padding:0 18px}
+summary{font-family:Fredoka;font-weight:600;font-size:18.5px;padding:15px 30px 15px 0;cursor:pointer;list-style:none;position:relative}
+summary::-webkit-details-marker{display:none}summary::after{content:"+";position:absolute;right:0;top:9px;font-size:28px;color:var(--laranja)}
+details[open] summary::after{content:"–"}details p{padding-bottom:16px;margin:0}
+.faq .w{max-width:780px}
+.final{background:var(--verde);color:#fff;text-align:center}.final h2{color:#fff}.final .btn{background:var(--amarelo-f);color:var(--tinta)}
+.final .pipa{width:86px;margin:0 auto 14px}
+footer{background:var(--tinta);color:#D8DED9;font-size:13.5px;padding:30px 0;text-align:center;line-height:1.6}
+footer a{color:#fff}footer p{max-width:780px;margin:0 auto 10px}
+.fixa{position:fixed;left:0;right:0;bottom:0;background:var(--papel);border-top:2.5px solid var(--tinta);padding:9px 14px;display:flex;align-items:center;justify-content:center;gap:14px;z-index:20;transform:translateY(110%);transition:transform .25s}
+.fixa.on{transform:none}.fixa .pp{font-family:Fredoka;font-weight:700;font-size:23px;line-height:1}.fixa .pp small{display:block;font-family:Nunito;font-size:11.5px;font-weight:800;color:var(--suave)}
+.fixa .btn{font-size:17px;padding:11px 22px;box-shadow:3px 3px 0 var(--tinta)}
+@media(max-width:820px){
+ section{padding:42px 0}.hero{padding-top:24px}.hero .g{grid-template-columns:1fr;gap:10px}.leque{height:96vw;max-height:470px;margin:26px auto 0;width:100%;max-width:440px}.tags{margin:14px 0 16px}.tags li{font-size:13px;padding:4px 11px}
+ .leque .pipa{width:64px;right:0;top:-10px}.hero .logo{font-size:25px;margin-bottom:10px}
+ .cards,.g3,.arqs,.g2{grid-template-columns:1fr}.sem{grid-template-columns:1fr 1fr}
+ .compra{flex-direction:column;align-items:stretch;text-align:center;gap:12px}.compra .btn{width:100%}
+ .garantia{flex-direction:column;text-align:center}.caixa{padding:26px 18px;box-shadow:5px 5px 0 var(--tinta)}
+ .preco{font-size:52px}
+}
+</style></head><body>
+<div class="aviso">Material digital · você recebe por e-mail logo após a compra · garantia de 7 dias</div>
+
+<header class="hero"><div class="w g">
+  <div>
+    <span class="logo "><i style="--lc:var(--laranja);transform:rotate(-5deg)">B</i><i style="--lc:var(--amarelo);transform:rotate(4deg)">o</i><i style="--lc:var(--coral);transform:rotate(-3deg)">r</i><i style="--lc:var(--ceu);transform:rotate(5deg)">a</i><i class="esp"></i><i style="--lc:var(--verde);transform:rotate(-4deg)">B</i><i style="--lc:var(--laranja);transform:rotate(3deg)">r</i><i style="--lc:var(--coral);transform:rotate(-5deg)">i</i><i style="--lc:var(--amarelo);transform:rotate(4deg)">n</i><i style="--lc:var(--ceu);transform:rotate(-3deg)">c</i><i style="--lc:var(--verde);transform:rotate(5deg)">a</i><i style="--lc:var(--laranja);transform:rotate(-4deg)">r</i><i style="--lc:var(--coral);transform:rotate(6deg)">!</i></span>
+    <h1>30 missões prontas para a próxima vez que ele pedir <em>o celular.</em></h1>
+    <p class="lead">O Bora Brincar é um desafio de 30 dias para a sua família reduzir a tela aos poucos, sem cortar tudo de uma vez: um guia para você e brincadeiras prontas para a criança.</p>
+    <ul class="tags"><li>Para crianças de 4 a 8 anos</li><li>15 a 30 minutos por dia</li><li>Com o que já tem em casa</li><li>Imprima ou leia no celular</li></ul>
+    <div class="compra" id="topo-compra"><div class="pp"><span class="preco"><small>R$</small>29<small>,90</small></span><span class="sub">pagamento único · Pix, cartão, Google Pay ou Apple Pay</span></div><a class="btn " data-checkout href="https://pay.cakto.com.br/xeh6s2b">Quero começar o desafio</a></div>
+    <p class="micro">Dá cerca de R$ 1 por dia de desafio. Se não servir para a sua casa, você tem 7 dias para pedir o dinheiro de volta.</p>
+  </div>
+  <div class="leque"><img src="img/capa-guia.jpg" alt="Capa do Guia dos Responsáveis" width="635" height="898"><img src="img/trilha.jpg" alt="Trilha dos 30 dias para pintar" width="635" height="898"><img src="img/cartas.jpg" alt="Cartas de missão do Bora Brincar" width="635" height="898"><svg class="pipa " viewBox="0 0 120 178" fill="none" stroke="var(--tinta)" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M60 128q-16 11 -3 22q13 10 -1 22" />
+  <path d="M52 143l-11 -5l2 11zM52 143l10 6l-1 -11z" fill="var(--coral-f)"/>
+  <path d="M59 163l-11 -3l3 10zM59 163l11 4l-3 -10z" fill="var(--ceu-f)"/>
+  <path d="M60 6L12 62H60z" fill="var(--laranja-f)"/><path d="M60 6L108 62H60z" fill="var(--amarelo-f)"/>
+  <path d="M12 62L60 128V62z" fill="var(--amarelo-f)"/><path d="M108 62L60 128V62z" fill="var(--laranja-f)"/>
+  <path d="M60 6L108 62L60 128L12 62z"/>
+  <circle cx="47" cy="53" r="4.6" fill="var(--tinta)" stroke="none"/><circle cx="73" cy="53" r="4.6" fill="var(--tinta)" stroke="none"/><circle cx="48.6" cy="51.4" r="1.5" fill="#fff" stroke="none"/><circle cx="74.6" cy="51.4" r="1.5" fill="#fff" stroke="none"/>
+  <path d="M51 68q9 9 18 0" />
+  <circle cx="37" cy="64" r="4.5" fill="var(--coral-f)" stroke="none" opacity=".75"/><circle cx="83" cy="64" r="4.5" fill="var(--coral-f)" stroke="none" opacity=".75"/>
+</svg></div>
+</div></header>
+
+<section class="dores"><div class="w centro">
+  <span class="olho k-coral">Você se identifica?</span>
+  <h2>A tela virou a resposta para <em>todo momento de tédio</em></h2>
+  <div class="cards" style="text-align:left">
+    <div class="dor k-coral"><svg class="ic " style="width:36px;height:36px" viewBox="0 0 48 48" fill="none" stroke="var(--tinta)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="24" r="18" class="f-coral"/><path d="M24 12v12l8 5"/></svg>Ele acorda e a primeira coisa que pede é o celular.</div>
+    <div class="dor k-laranja"><svg class="ic " style="width:36px;height:36px" viewBox="0 0 48 48" fill="none" stroke="var(--tinta)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 18q7-9 13 0t13 0t14 0M4 32q7-9 13 0t13 0t14 0"/></svg>Desligar a TV vira choro, negociação e "só mais um".</div>
+    <div class="dor k-amarelo"><svg class="ic " style="width:36px;height:36px" viewBox="0 0 48 48" fill="none" stroke="var(--tinta)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="7" width="34" height="34" rx="7" class="f-amarelo"/><g fill="var(--tinta)" stroke="none"><circle cx="16" cy="16" r="2.6"/><circle cx="32" cy="16" r="2.6"/><circle cx="24" cy="24" r="2.6"/><circle cx="16" cy="32" r="2.6"/><circle cx="32" cy="32" r="2.6"/></g></svg>Você tira a tela e, cinco minutos depois, escuta "não tem nada pra fazer".</div>
+    <div class="dor k-ceu"><svg class="ic " style="width:36px;height:36px" viewBox="0 0 48 48" fill="none" stroke="var(--tinta)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M24 41C10 31 5 23 5 16a9.5 9.5 0 0 1 19-2a9.5 9.5 0 0 1 19 2c0 7-5 15-19 25z" class="f-ceu"/></svg>No fim do dia, cansada, você cede. E depois fica aquela culpa.</div>
+  </div>
+  <div class="nota" style="text-align:left"><h3>Antes de tudo: a culpa não é sua.</h3>
+  <p>A tela resolve muita coisa: a fila do banco, o jantar que precisa sair, os dez minutos de silêncio que todo adulto merece. O problema não é ela existir. É ela virar a saída automática para tudo.</p>
+  <p><b>E só tirar não funciona.</b> Quando o aparelho some e nada entra no lugar, sobra um buraco. A criança reclama, você cansa e a tela volta. O que falta é ter o que colocar no lugar, já pronto, na hora do aperto.</p></div>
+</div></section>
+
+<section><div class="w centro">
+  <span class="olho k-verde">Como o Bora Brincar funciona</span>
+  <h2>Três peças que <em>andam juntas</em></h2>
+  <p class="lead">Você não precisa virar animadora de festa nem brincar o dia inteiro. O plano pede um momento por dia.</p>
+  <div class="g3">
+    <div class="peca k-amarelo"><svg class="ic " style="width:56px;height:56px" viewBox="0 0 48 48" fill="none" stroke="var(--tinta)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 18q7-9 13 0t13 0t14 0M4 32q7-9 13 0t13 0t14 0"/></svg><h3>Um momento por vez</h3><p>Nada de proibir tudo na segunda-feira. Você escolhe um horário do dia, o mais fácil, e começa por ele.</p></div>
+    <div class="peca k-laranja"><svg class="ic " style="width:56px;height:56px" viewBox="0 0 48 48" fill="none" stroke="var(--tinta)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22h36v19H6z" class="f-laranja"/><path d="M6 22c0-8 4-13 9-13h18c5 0 9 5 9 13" fill="#fff"/><path d="M21 22h6v8h-6z" fill="#fff"/></svg><h3>Brincadeira já pronta</h3><p>Uma carta de missão por dia e um pote de ideias. Ninguém precisa inventar nada na hora.</p></div>
+    <div class="peca k-coral"><svg class="ic " style="width:56px;height:56px" viewBox="0 0 48 48" fill="none" stroke="var(--tinta)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="15" cy="12" r="6" class="f-coral"/><circle cx="35" cy="20" r="4.5" class="f-coral"/><path d="M5 44V30a10 10 0 0 1 20 0v14M28 44v-9a7 7 0 0 1 14 0v9M25 32h3"/></svg><h3>Família junto</h3><p>Os combinados valem para todo mundo, e o guia mostra o que dizer quando vem a reclamação.</p></div>
+  </div>
+</div></section>
+
+<section class="gal"><div class="w centro">
+  <span class="olho k-amarelo" style="color:var(--tinta)">Veja por dentro</span>
+  <h2>Páginas <em>de verdade</em> do material</h2>
+  <p class="lead">Nada de pasta bagunçada de PDFs. É um programa guiado, com começo, meio e fim.</p>
+</div>
+  <div class="rolo"><figure><img loading="lazy" src="img/cartas.jpg" alt="Cartas de missão: uma por dia" width="635" height="898"><figcaption>Cartas de missão: uma por dia</figcaption></figure><figure><img loading="lazy" src="img/trilha.jpg" alt="Trilha dos 30 dias para pintar" width="635" height="898"><figcaption>Trilha dos 30 dias para pintar</figcaption></figure><figure><img loading="lazy" src="img/guia.jpg" alt="Guia dos pais: a hora de desligar" width="635" height="898"><figcaption>Guia dos pais: a hora de desligar</figcaption></figure><figure><img loading="lazy" src="img/entediado.jpg" alt="Cartas "Tô Entediado"" width="635" height="898"><figcaption>Cartas "Tô Entediado"</figcaption></figure><figure><img loading="lazy" src="img/colorir.jpg" alt="Páginas para colorir" width="635" height="898"><figcaption>Páginas para colorir</figcaption></figure><figure><img loading="lazy" src="img/bingo.jpg" alt="Bingo de observação" width="635" height="898"><figcaption>Bingo de observação</figcaption></figure><figure><img loading="lazy" src="img/frases.jpg" alt="Frases prontas para a hora do aperto" width="635" height="898"><figcaption>Frases prontas para a hora do aperto</figcaption></figure><figure><img loading="lazy" src="img/memoria.jpg" alt="Jogo da memória" width="635" height="898"><figcaption>Jogo da memória</figcaption></figure><figure><img loading="lazy" src="img/certificado.jpg" alt="Certificado do dia 30" width="635" height="449"><figcaption>Certificado do dia 30</figcaption></figure></div>
+  <p class="arraste">← arraste para o lado para ver mais →</p>
+</section>
+
+<section><div class="w">
+  <div class="centro"><span class="olho k-laranja">O que você recebe</span>
+  <h2>8 arquivos, <em>82 páginas</em>, tudo organizado</h2>
+  <p class="lead">Cada arquivo tem uma função. O primeiro explica por onde começar.</p></div>
+  <div class="arqs"><div class="arq k-laranja"><svg class="ic " style="width:52px;height:52px" viewBox="0 0 48 48" fill="none" stroke="var(--tinta)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M24 4l13 15-13 19-13-19z" class="f-laranja"/><path d="M24 4v34M11 19h26M24 38q-6 3 0 7"/></svg><div><i>ARQUIVO 00 · 4 PÁGINAS</i><b>Comece Aqui</b><span>O mapa do kit e os seus primeiros 10 minutos.</span></div></div><div class="arq k-verde"><svg class="ic " style="width:52px;height:52px" viewBox="0 0 48 48" fill="none" stroke="var(--tinta)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M24 12c-5-4-12-5-19-4v29c7-1 14 0 19 4c5-4 12-5 19-4V8c-7-1-14 0-19 4z" class="f-verde"/><path d="M24 12v29"/></svg><div><i>ARQUIVO 01 · 14 PÁGINAS</i><b>Guia dos Responsáveis</b><span>Os 6 passos para reduzir aos poucos, com frases prontas para a hora de desligar.</span></div></div><div class="arq k-amarelo"><svg class="ic " style="width:52px;height:52px" viewBox="0 0 48 48" fill="none" stroke="var(--tinta)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M24 5l5.6 12.2 13.4 1.6-9.9 9.2 2.6 13.2L24 34.6 12.3 41.2l2.6-13.2L5 18.8l13.4-1.6z" class="f-amarelo"/></svg><div><i>ARQUIVO 02 · 17 PÁGINAS</i><b>30 Cartas de Missão</b><span>Uma brincadeira por dia, com tempo, materiais e adaptação por idade.</span></div></div><div class="arq k-ceu"><svg class="ic " style="width:52px;height:52px" viewBox="0 0 48 48" fill="none" stroke="var(--tinta)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="9" width="36" height="33" rx="5" class="f-ceu"/><path d="M6 19h36M15 5v8M33 5v8M14 27h4M22 27h4M30 27h4M14 34h4M22 34h4"/></svg><div><i>ARQUIVO 03 · 6 PÁGINAS</i><b>Calendário e Conquistas</b><span>Trilha de 30 dias, medalhas, planejador, acordo da família e certificado.</span></div></div><div class="arq k-coral"><svg class="ic " style="width:52px;height:52px" viewBox="0 0 48 48" fill="none" stroke="var(--tinta)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="7" width="34" height="34" rx="7" class="f-coral"/><g fill="var(--tinta)" stroke="none"><circle cx="16" cy="16" r="2.6"/><circle cx="32" cy="16" r="2.6"/><circle cx="24" cy="24" r="2.6"/><circle cx="16" cy="32" r="2.6"/><circle cx="32" cy="32" r="2.6"/></g></svg><div><i>ARQUIVO 04 · 7 PÁGINAS</i><b>32 Cartas "Tô Entediado"</b><span>Para a criança sortear quando bater o tédio. O famoso Pote do Tédio.</span></div></div><div class="arq k-lilas"><svg class="ic " style="width:52px;height:52px" viewBox="0 0 48 48" fill="none" stroke="var(--tinta)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M33 5l10 10-25 25-13 3 3-13z" class="f-lilas"/><path d="M27 11l10 10M8 30l10 10"/></svg><div><i>ARQUIVO 05 · 24 PÁGINAS</i><b>Caderno de Atividades</b><span>Colorir, labirintos, caça-palavras, mímica, jogo da memória, bingo e fantoches.</span></div></div><div class="arq k-laranja"><svg class="ic " style="width:52px;height:52px" viewBox="0 0 48 48" fill="none" stroke="var(--tinta)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 16l18-9 18 9v18l-18 9-18-9z" class="f-laranja"/><path d="M6 16l18 9 18-9M24 25v18"/></svg><div><i>ARQUIVO 06 · 5 PÁGINAS</i><b>40 Brincadeiras sem Impressão</b><span>Com almofada, meia, colher e caixa. Oito delas só com a voz e o corpo.</span></div></div><div class="arq k-verde"><svg class="ic " style="width:52px;height:52px" viewBox="0 0 48 48" fill="none" stroke="var(--tinta)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 6h20v12a10 10 0 0 1-20 0z" class="f-verde"/><path d="M14 9H6c0 8 4 11 9 12M34 9h8c0 8-4 11-9 12M24 28v8M15 42h18M18 36h12v6H18z"/></svg><div><i>ARQUIVO 07 · 5 PÁGINAS</i><b>Plano de Continuidade</b><span>Para decidir o que fica depois do dia 30.</span></div></div></div>
+  <div class="extra">Tudo vem em duas versões: <b>colorida</b> e <b>econômica em preto e branco</b>, para gastar pouca tinta. E a criança ainda pode colorir.</div>
+  <div class="centro" style="margin-top:28px"><a class="btn g" data-checkout href="https://pay.cakto.com.br/xeh6s2b">Quero o kit por R$ 29,90</a></div>
+</div></section>
+
+<section class="passos"><div class="w centro">
+  <span class="olho k-verde">Do e-mail à brincadeira</span>
+  <h2>Você começa <em>hoje mesmo</em></h2>
+  <div class="g3" style="text-align:left">
+    <div class="passo k-amarelo"><span class="n">1</span><h3>Recebe por e-mail</h3><p>Assim que o pagamento é aprovado, os arquivos chegam para baixar no celular ou no computador.</p></div>
+    <div class="passo k-laranja"><span class="n">2</span><h3>Escolhe um momento</h3><p>Um só, o mais fácil. Por exemplo: os 20 minutos depois do jantar. É a "hora de brincar" da casa.</p></div>
+    <div class="passo k-coral"><span class="n">3</span><h3>Abre a Carta do Dia 1</h3><p>A primeira missão pede só papel e lápis. Depois de brincar, a criança pinta uma casa da trilha.</p></div>
+  </div>
+  <h3 style="font-size:24px;margin-top:38px;color:var(--verde)">As quatro semanas do desafio</h3>
+  <div class="sem">
+    <div class="k-amarelo"><svg class="ic " style="width:44px;height:44px" viewBox="0 0 48 48" fill="none" stroke="var(--tinta)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="20" cy="20" r="13" class="f-amarelo"/><path d="M30 30l13 13"/></svg><b>Semana 1<br>Descobrir a rotina</b><span>Caça às cores, história inventada, mímica.</span></div>
+    <div class="k-laranja"><svg class="ic " style="width:44px;height:44px" viewBox="0 0 48 48" fill="none" stroke="var(--tinta)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22h36v19H6z" class="f-laranja"/><path d="M6 22c0-8 4-13 9-13h18c5 0 9 5 9 13" fill="#fff"/><path d="M21 22h6v8h-6z" fill="#fff"/></svg><b>Semana 2<br>Tela por aventura</b><span>Caça ao tesouro, circuito, mini chef.</span></div>
+    <div class="k-coral"><svg class="ic " style="width:44px;height:44px" viewBox="0 0 48 48" fill="none" stroke="var(--tinta)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="15" cy="12" r="6" class="f-coral"/><circle cx="35" cy="20" r="4.5" class="f-coral"/><path d="M5 44V30a10 10 0 0 1 20 0v14M28 44v-9a7 7 0 0 1 14 0v9M25 32h3"/></svg><b>Semana 3<br>Brincar junto</b><span>Teatro, passeio de detetive, combinados.</span></div>
+    <div class="k-verde"><svg class="ic " style="width:44px;height:44px" viewBox="0 0 48 48" fill="none" stroke="var(--tinta)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 6h20v12a10 10 0 0 1-20 0z" class="f-verde"/><path d="M14 9H6c0 8 4 11 9 12M34 9h8c0 8-4 11-9 12M24 28v8M15 42h18M18 36h12v6H18z"/></svg><b>Semana 4<br>Novos hábitos</b><span>Cabana, jogo inventado, certificado.</span></div>
+  </div>
+</div></section>
+
+<section><div class="w">
+  <div class="centro"><span class="olho k-ceu">Com transparência</span><h2>Para quem é. <em>E para quem não é.</em></h2></div>
+  <div class="g2">
+    <div class="quem k-verde"><h3>É para a sua família se</h3><ul><li>você sente que a tela ocupa espaço demais na rotina;</li><li>a hora de desligar costuma virar conflito;</li><li>faltam ideias simples para colocar no lugar;</li><li>você prefere mudar aos poucos, sem proibir tudo.</li></ul></div>
+    <div class="quem k-coral"><h3>Não é para você se</h3><ul><li>procura um tratamento ou uma avaliação da criança;</li><li>espera que a tela suma sem um adulto participar;</li><li>quer um produto físico entregue em casa;</li><li>busca resultado garantido: cada casa tem o seu ritmo.</li></ul></div>
+  </div>
+</div></section>
+
+<section class="oferta" id="oferta"><div class="w">
+  <div class="caixa">
+    <span style="font-size:27px" class="logo "><i style="--lc:var(--laranja);transform:rotate(-5deg)">B</i><i style="--lc:var(--amarelo);transform:rotate(4deg)">o</i><i style="--lc:var(--coral);transform:rotate(-3deg)">r</i><i style="--lc:var(--ceu);transform:rotate(5deg)">a</i><i class="esp"></i><i style="--lc:var(--verde);transform:rotate(-4deg)">B</i><i style="--lc:var(--laranja);transform:rotate(3deg)">r</i><i style="--lc:var(--coral);transform:rotate(-5deg)">i</i><i style="--lc:var(--amarelo);transform:rotate(4deg)">n</i><i style="--lc:var(--ceu);transform:rotate(-3deg)">c</i><i style="--lc:var(--verde);transform:rotate(5deg)">a</i><i style="--lc:var(--laranja);transform:rotate(-4deg)">r</i><i style="--lc:var(--coral);transform:rotate(6deg)">!</i></span>
+    <h2 style="margin-top:10px">Desafio de 30 Dias</h2>
+    <ul><li>Guia dos Responsáveis, com os 6 passos</li><li>30 Cartas de Missão, uma por dia</li><li>Trilha de 30 dias, medalhas e certificado</li><li>32 Cartas "Tô Entediado"</li><li>Caderno de Atividades com 24 páginas</li><li>40 brincadeiras sem impressão</li><li>Plano de Continuidade para depois do dia 30</li><li>Versão colorida e versão econômica P&amp;B</li></ul>
+    <span class="preco"><small>R$</small>29<small>,90</small></span><p class="unico">pagamento único · sem mensalidade · Pix, cartão, Google Pay ou Apple Pay</p>
+    <a class="btn g" data-checkout href="https://pay.cakto.com.br/xeh6s2b">Quero começar o desafio</a>
+    <div class="selos"><span>Acesso imediato por e-mail</span><span>7 dias de garantia</span><span>Produto digital, sem frete</span></div>
+  </div>
+  <div class="garantia"><div class="sete">7<small>DIAS</small></div><div><h3>Garantia de 7 dias</h3><p>Baixe, leia e teste com a sua família. Se achar que não serve para a sua casa, é só pedir o reembolso dentro de 7 dias e o valor é devolvido integralmente.</p></div></div>
+</div></section>
+
+<section class="faq"><div class="w">
+  <div class="centro"><span class="olho k-lilas">Dúvidas comuns</span><h2>Perguntas <em>frequentes</em></h2></div>
+  <div style="margin-top:22px"><details><summary>É um produto físico? Chega pelo correio?</summary><p>Não. É um material digital: 8 arquivos em PDF que você recebe por e-mail logo depois da compra, para baixar e, se quiser, imprimir.</p></details><details><summary>Preciso imprimir tudo?</summary><p>Não. Dá para ler a carta do dia no celular e brincar. Se quiser imprimir só o essencial, são 6 folhas para a primeira semana. O kit também vem numa versão econômica em preto e branco.</p></details><details><summary>Serve para que idade?</summary><p>Foi pensado para crianças de 4 a 8 anos, sempre com um adulto por perto. Cada carta traz uma dica para deixar a missão mais fácil (4 e 5 anos) ou mais desafiadora (6 a 8 anos).</p></details><details><summary>Vou ter que cortar as telas de uma vez?</summary><p>Não, e o guia nem recomenda. A proposta é mudar um momento do dia por vez, começando pelo mais fácil.</p></details><details><summary>Quanto tempo por dia eu preciso ter?</summary><p>De 15 a 30 minutos de um adulto presente, no horário que a sua casa escolher. Várias atividades a criança faz sozinha, perto de você.</p></details><details><summary>Preciso comprar material?</summary><p>Não. As missões usam papel, lápis, caixas, almofadas, lençol e outras coisas que já existem em casa.</p></details><details><summary>É um tratamento para vício em telas?</summary><p>Não. É um material educativo para organizar hábitos da família. Não avalia a criança, não trata nenhuma condição e não substitui pediatra, psicólogo ou escola.</p></details><details><summary>E se não servir para a minha família?</summary><p>Você tem 7 dias de garantia. É só pedir o reembolso dentro desse prazo e o valor é devolvido integralmente.</p></details></div>
+</div></section>
+
+<section class="final"><div class="w">
+  <svg class="pipa " viewBox="0 0 120 178" fill="none" stroke="var(--tinta)" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M60 128q-16 11 -3 22q13 10 -1 22" />
+  <path d="M52 143l-11 -5l2 11zM52 143l10 6l-1 -11z" fill="var(--coral-f)"/>
+  <path d="M59 163l-11 -3l3 10zM59 163l11 4l-3 -10z" fill="var(--ceu-f)"/>
+  <path d="M60 6L12 62H60z" fill="var(--laranja-f)"/><path d="M60 6L108 62H60z" fill="var(--amarelo-f)"/>
+  <path d="M12 62L60 128V62z" fill="var(--amarelo-f)"/><path d="M108 62L60 128V62z" fill="var(--laranja-f)"/>
+  <path d="M60 6L108 62L60 128L12 62z"/>
+  <path d="M41 54q6 -6 12 0M67 54q6 -6 12 0" fill="none"/>
+  <path d="M51 68q9 9 18 0" />
+  <circle cx="37" cy="64" r="4.5" fill="var(--coral-f)" stroke="none" opacity=".75"/><circle cx="83" cy="64" r="4.5" fill="var(--coral-f)" stroke="none" opacity=".75"/>
+</svg>
+  <h2>Comece com uma mudança <em style="color:var(--amarelo-f)">pequena e possível</em></h2>
+  <p class="lead" style="margin:0 auto 24px">Um momento do dia, uma carta de missão e vinte minutos de brincadeira. O resto vem aos poucos.</p>
+  <a class="btn g" data-checkout href="https://pay.cakto.com.br/xeh6s2b">Quero o Bora Brincar por R$ 29,90</a>
+</div></section>
+
+<footer><div class="w">
+  <p><b>Bora Brincar!</b> Menos telas. Mais infância.</p>
+  <p>Material educativo para organização de hábitos familiares. Não é tratamento nem diagnóstico e não substitui a orientação de pediatra, psicólogo ou outro profissional. Os resultados variam de família para família.</p>
+  <p>Produto digital: nenhum item físico é enviado. Suporte: <a href="mailto:contato@SEU-DOMINIO.com.br">contato@SEU-DOMINIO.com.br</a></p>
+  <p>NOME OU RAZÃO SOCIAL · CPF/CNPJ</p>
+  <p>Este site não é afiliado ao Facebook, ao Instagram ou à Meta Platforms, Inc.</p>
+</div></footer>
+
+<div class="fixa" id="fixa"><div class="pp">R$ 29,90<small>pagamento único</small></div><a class="btn " data-checkout href="https://pay.cakto.com.br/xeh6s2b">Quero começar</a></div>
+<script>
+// Repassa os parâmetros do anúncio (utm, fbclid...) para o checkout, para a plataforma saber de qual anúncio veio a venda.
+(function(){var q=location.search.slice(1);if(q)document.querySelectorAll('[data-checkout]').forEach(function(a){a.href+=(a.href.indexOf('?')<0?'?':'&')+q});
+var f=document.getElementById('fixa'),t=document.getElementById('topo-compra'),o=document.getElementById('oferta');
+if('IntersectionObserver'in window){var v={};var io=new IntersectionObserver(function(es){es.forEach(function(e){v[e.target.id]=e.isIntersecting});f.classList.toggle('on',!v['topo-compra']&&!v['oferta'])});io.observe(t);io.observe(o)}else f.classList.add('on')})();
+</script>
+</body></html>

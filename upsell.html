@@ -1,0 +1,139 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Bora Brincar nas Férias · pacote extra opcional</title>
+<link rel="preload" href="fonts/fredoka-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Fredoka;src:url(fonts/fredoka-latin.woff2) format("woff2");font-weight:400 700;font-display:swap}
+@font-face{font-family:Nunito;src:url(fonts/nunito-latin.woff2) format("woff2");font-weight:400 800;font-display:swap}
+:root{--papel:#FFF8EC;--branco:#fff;--tinta:#26332D;--suave:#5B6860;--linha:#E4D9C5;
+--laranja:#EC6F14;--laranja-f:#F58A2E;--laranja-c:#FFE6D0;--verde:#2F6B4F;--verde-f:#3F8A66;--verde-c:#DDF0E4;
+--amarelo:#B98200;--amarelo-f:#FFC93C;--amarelo-c:#FFF1C2;--ceu:#1F7FB5;--ceu-f:#62BCEA;--ceu-c:#DFF1FB;
+--coral:#D9455C;--coral-f:#F47A8C;--coral-c:#FDE2E6;--lilas:#6A57D1;--lilas-f:#9C8DEE;--lilas-c:#EAE6FC}
+.k-laranja{--c:var(--laranja);--cf:var(--laranja-f);--cc:var(--laranja-c)}.f-laranja{fill:var(--laranja-f)}.k-verde{--c:var(--verde);--cf:var(--verde-f);--cc:var(--verde-c)}.f-verde{fill:var(--verde-f)}.k-amarelo{--c:var(--amarelo);--cf:var(--amarelo-f);--cc:var(--amarelo-c)}.f-amarelo{fill:var(--amarelo-f)}.k-ceu{--c:var(--ceu);--cf:var(--ceu-f);--cc:var(--ceu-c)}.f-ceu{fill:var(--ceu-f)}.k-coral{--c:var(--coral);--cf:var(--coral-f);--cc:var(--coral-c)}.f-coral{fill:var(--coral-f)}.k-lilas{--c:var(--lilas);--cf:var(--lilas-f);--cc:var(--lilas-c)}.f-lilas{fill:var(--lilas-f)}
+*{box-sizing:border-box}
+body{margin:0;font-family:Nunito,system-ui,Arial,sans-serif;font-size:17px;line-height:1.5;color:var(--tinta);background:var(--papel);font-weight:500}
+h1,h2,h3{font-family:Fredoka,Nunito,sans-serif;font-weight:600;line-height:1.1;margin:0}
+img{max-width:100%;height:auto;display:block}p{margin:0 0 14px}b{font-weight:800}
+.w{max-width:920px;margin:0 auto;padding:0 20px}
+.ok{background:var(--verde);color:#fff;text-align:center;font-size:15px;font-weight:800;padding:10px 14px}
+.ok span{display:inline-flex;width:22px;height:22px;border-radius:50%;background:#fff;color:var(--verde);align-items:center;justify-content:center;font-size:14px;margin-right:8px;vertical-align:-3px}
+.logo{font-family:Fredoka;font-weight:700;white-space:nowrap;display:inline-block;line-height:1;font-size:26px}
+.logo i{font-style:normal;display:inline-block;color:var(--lc,var(--tinta))}.logo .esp{width:.28em}
+section{padding:44px 0}.centro{text-align:center}
+.olho{display:inline-block;font-family:Fredoka;font-weight:600;font-size:13px;letter-spacing:.8px;text-transform:uppercase;color:#fff;background:var(--cf,var(--laranja-f));border-radius:99px;padding:5px 16px;margin-bottom:12px}
+h1{font-size:clamp(30px,6vw,46px);margin:14px 0}h1 em,h2 em{font-style:normal;color:var(--laranja)}
+h2{font-size:clamp(25px,5vw,34px);color:var(--verde);margin-bottom:12px}
+.lead{font-size:19px;font-weight:600;max-width:680px;margin-left:auto;margin-right:auto}
+.btn{display:inline-block;font-family:Fredoka;font-weight:600;font-size:21px;color:#fff;background:var(--verde-f);border:2.5px solid var(--tinta);border-radius:99px;padding:17px 30px;text-decoration:none;box-shadow:4px 4px 0 var(--tinta);text-align:center;width:100%;max-width:480px;transition:transform .12s,box-shadow .12s}
+.btn:hover,.btn:active{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--tinta)}
+.nao{display:block;margin:18px auto 0;font-weight:800;font-size:15.5px;color:var(--suave);text-decoration:underline;width:fit-content;padding:8px}
+.preco{font-family:Fredoka;font-weight:700;font-size:56px;line-height:1;color:var(--tinta);display:block}.preco small{font-size:.42em;vertical-align:top;margin:0 2px;position:relative;top:.25em}
+.unico{font-weight:800;color:var(--suave);font-size:14.5px;margin:4px 0 16px}
+.micro{font-size:14px;color:var(--suave);font-weight:700;margin:14px auto 0;max-width:520px}
+.topo{padding:26px 0 40px}
+.leque{position:relative;height:400px;max-width:520px;margin:26px auto 30px}
+.leque img{position:absolute;width:50%;border:2.5px solid var(--tinta);border-radius:12px;box-shadow:6px 6px 0 var(--tinta);background:#fff}
+.leque img:nth-child(1){left:0;top:36px;transform:rotate(-8deg)}
+.leque img:nth-child(2){right:0;top:22px;transform:rotate(7deg)}
+.leque img:nth-child(3){left:25%;top:0;transform:rotate(-1deg);z-index:2}
+.leque .pipa{position:absolute;width:74px;right:-8px;top:-26px;z-index:3;transform:rotate(14deg)}
+.faixa{background:var(--branco);border-top:2.5px solid var(--tinta);border-bottom:2.5px solid var(--tinta)}
+.g4{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:22px}
+.oca{background:var(--cc);border:2.5px solid var(--tinta);border-radius:20px;padding:18px 14px;text-align:center}
+.oca b{font-family:Fredoka;font-weight:600;font-size:19px;display:block;line-height:1.15;margin:8px 0 4px}.oca span{font-size:15px;line-height:1.35;display:block}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px}
+.item{display:flex;gap:14px;align-items:center;background:var(--cc);border:2px solid var(--c);border-radius:18px;padding:14px 16px;text-align:left}
+.item svg{flex:none}.item b{font-family:Fredoka;font-weight:600;font-size:18.5px;display:block;line-height:1.15}.item span{font-size:15px;line-height:1.35;display:block}
+.rolo{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:10px 20px 18px;margin-top:16px;-webkit-overflow-scrolling:touch}
+.rolo figure{flex:none;width:min(68vw,270px);margin:0 auto;scroll-snap-align:center}
+.rolo img{border-radius:12px;border:2.5px solid var(--tinta);background:#fff;width:100%}
+.rolo figcaption{font-weight:800;font-size:14.5px;text-align:center;margin-top:8px}
+.nota{background:var(--amarelo-c);border:2.5px solid var(--tinta);border-radius:22px;padding:20px 22px;box-shadow:5px 5px 0 var(--tinta);max-width:760px;margin:0 auto;text-align:left}
+.nota h3{font-size:22px;margin-bottom:8px}.nota p:last-child{margin:0}
+.oferta{background:var(--ceu-f)}
+.caixa{background:var(--papel);border:3px solid var(--tinta);border-radius:28px;box-shadow:8px 8px 0 var(--tinta);max-width:600px;margin:0 auto;padding:28px 24px;text-align:center}
+.caixa ul{list-style:none;padding:0;margin:16px 0;text-align:left}
+.caixa li{padding:8px 0 8px 34px;position:relative;border-bottom:1.5px dashed var(--linha);font-weight:700}
+.caixa li::before{content:"✓";position:absolute;left:0;top:7px;width:23px;height:23px;border-radius:50%;background:var(--verde-f);color:#fff;font-weight:800;font-size:14px;display:flex;align-items:center;justify-content:center}
+.selos{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:16px}
+.selos span{font-size:13px;font-weight:800;border:2px solid var(--tinta);border-radius:99px;padding:4px 12px;background:var(--branco)}
+.passo{background:var(--branco);border:2.5px solid var(--tinta);border-radius:22px;padding:20px;display:flex;gap:16px;align-items:flex-start;text-align:left;margin-bottom:14px}
+.passo .n{flex:none;font-family:Fredoka;font-weight:700;font-size:24px;width:46px;height:46px;border-radius:50%;background:var(--cf);border:2.5px solid var(--tinta);display:flex;align-items:center;justify-content:center}
+.passo h3{font-size:20px;margin-bottom:5px}.passo p{margin:0;font-size:16px}
+.festa{width:110px;margin:0 auto 6px}
+.ajuda{background:var(--ceu-c);border:2px solid var(--ceu);border-radius:18px;padding:16px 18px;text-align:left;margin-top:8px}
+.ajuda p:last-child{margin:0}.ajuda a{color:var(--tinta);font-weight:800}
+footer{background:var(--tinta);color:#D8DED9;font-size:13.5px;padding:28px 0;text-align:center;line-height:1.6}
+footer a{color:#fff}footer p{max-width:760px;margin:0 auto 10px}
+@media(max-width:760px){section{padding:36px 0}.topo{padding-top:20px}.g4{grid-template-columns:1fr 1fr}.g2{grid-template-columns:1fr}
+ .leque{height:76vw;max-height:400px}.leque .pipa{width:58px;right:0;top:-18px}.caixa{padding:24px 18px;box-shadow:5px 5px 0 var(--tinta)}.preco{font-size:50px}.btn{font-size:19px;padding:16px 18px}}
+</style></head><body>
+<div class="ok"><span>✓</span>Compra confirmada. O seu Bora Brincar já está a caminho do seu e-mail.</div>
+
+<header class="topo"><div class="w centro">
+  <span class="logo "><i style="--lc:var(--laranja);transform:rotate(-5deg)">B</i><i style="--lc:var(--amarelo);transform:rotate(4deg)">o</i><i style="--lc:var(--coral);transform:rotate(-3deg)">r</i><i style="--lc:var(--ceu);transform:rotate(5deg)">a</i><i class="esp"></i><i style="--lc:var(--verde);transform:rotate(-4deg)">B</i><i style="--lc:var(--laranja);transform:rotate(3deg)">r</i><i style="--lc:var(--coral);transform:rotate(-5deg)">i</i><i style="--lc:var(--amarelo);transform:rotate(4deg)">n</i><i style="--lc:var(--ceu);transform:rotate(-3deg)">c</i><i style="--lc:var(--verde);transform:rotate(5deg)">a</i><i style="--lc:var(--laranja);transform:rotate(-4deg)">r</i><i style="--lc:var(--coral);transform:rotate(6deg)">!</i></span>
+  <div><span class="olho k-ceu" style="margin-top:16px">Um extra opcional, antes de você ir</span></div>
+  <h1>E nas férias, com a criança <em>o dia inteiro em casa?</em></h1>
+  <p class="lead">O desafio de 30 dias cuida de um momento do dia. O <b>Bora Brincar nas Férias</b> é um pacote à parte para os dias sem escola: 40 ideias novas, separadas por tipo de dia.</p>
+  <div class="leque"><img src="img/f-casa.jpg" alt="Página de ideias para férias em casa" width="635" height="898"><img src="img/f-passaporte.jpg" alt="Passaporte das Férias" width="635" height="898"><img src="img/f-capa.jpg" alt="Capa do Bora Brincar nas Férias" width="635" height="898"><svg class="pipa " viewBox="0 0 120 178" fill="none" stroke="var(--tinta)" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M60 128q-16 11 -3 22q13 10 -1 22" />
+  <path d="M52 143l-11 -5l2 11zM52 143l10 6l-1 -11z" fill="var(--coral-f)"/>
+  <path d="M59 163l-11 -3l3 10zM59 163l11 4l-3 -10z" fill="var(--ceu-f)"/>
+  <path d="M60 6L12 62H60z" fill="var(--laranja-f)"/><path d="M60 6L108 62H60z" fill="var(--amarelo-f)"/>
+  <path d="M12 62L60 128V62z" fill="var(--amarelo-f)"/><path d="M108 62L60 128V62z" fill="var(--laranja-f)"/>
+  <path d="M60 6L108 62L60 128L12 62z"/>
+  <circle cx="47" cy="53" r="4.6" fill="var(--tinta)" stroke="none"/><circle cx="73" cy="53" r="4.6" fill="var(--tinta)" stroke="none"/><circle cx="48.6" cy="51.4" r="1.5" fill="#fff" stroke="none"/><circle cx="74.6" cy="51.4" r="1.5" fill="#fff" stroke="none"/>
+  <path d="M51 68q9 9 18 0" />
+  <circle cx="37" cy="64" r="4.5" fill="var(--coral-f)" stroke="none" opacity=".75"/><circle cx="83" cy="64" r="4.5" fill="var(--coral-f)" stroke="none" opacity=".75"/>
+</svg></div>
+  <span class="preco"><small>R$</small>19<small>,90</small></span><p class="unico">pagamento único · Pix, cartão, Google Pay ou Apple Pay</p>
+  <a class="btn" data-passa href="https://COLOQUE-AQUI-O-LINK-DE-ACEITE-DO-UPSELL">Sim, quero o pacote de férias</a>
+  <a class="nao" data-passa href="obrigado.html">Não, obrigada. Quero só o meu kit.</a>
+</div></header>
+
+<section class="faixa"><div class="w centro">
+  <span class="olho k-laranja">Uma seção para cada tipo de dia</span>
+  <h2>Você abre na página do <em>dia que está tendo</em></h2>
+  <div class="g4">
+    <div class="oca k-amarelo"><svg class="ic " style="width:52px;height:52px" viewBox="0 0 48 48" fill="none" stroke="var(--tinta)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 22v20h30V22" fill="#fff"/><path d="M4 24L24 6l20 18z" class="f-amarelo"/><path d="M20 42V30h8v12"/></svg><b>Férias em casa</b><span>Acampamento na sala, olimpíadas da casa, correio da família.</span></div>
+    <div class="oca k-ceu"><svg class="ic " style="width:52px;height:52px" viewBox="0 0 48 48" fill="none" stroke="var(--tinta)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 31h38l-6 11H11z" class="f-ceu"/><path d="M24 31V5M24 7l13 18H24z" fill="#fff"/></svg><b>Viagem e carro</b><span>Para estrada, ônibus, avião e fila. Nada para carregar.</span></div>
+    <div class="oca k-lilas"><svg class="ic " style="width:52px;height:52px" viewBox="0 0 48 48" fill="none" stroke="var(--tinta)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M13 37a9 9 0 0 1 0-18a12 12 0 0 1 23-2a10 10 0 0 1 0 20z" class="f-lilas"/></svg><b>Dia de chuva</b><span>Para quando ninguém pode sair e a energia está sobrando.</span></div>
+    <div class="oca k-coral"><svg class="ic " style="width:52px;height:52px" viewBox="0 0 48 48" fill="none" stroke="var(--tinta)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="15" cy="12" r="6" class="f-coral"/><circle cx="35" cy="20" r="4.5" class="f-coral"/><path d="M5 44V30a10 10 0 0 1 20 0v14M28 44v-9a7 7 0 0 1 14 0v9M25 32h3"/></svg><b>Fim de semana</b><span>Para os dias em que há mais adultos por perto.</span></div>
+  </div>
+  <div class="g2">
+    <div class="item k-laranja"><svg class="ic " style="width:48px;height:48px" viewBox="0 0 48 48" fill="none" stroke="var(--tinta)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="9" width="36" height="33" rx="5" class="f-laranja"/><path d="M6 19h36M15 5v8M33 5v8M14 27h4M22 27h4M30 27h4M14 34h4M22 34h4"/></svg><div><b>Planejador das férias</b><span>Seis semanas para pendurar na geladeira. Uma ideia por dia já é muito.</span></div></div>
+    <div class="item k-ceu"><svg class="ic " style="width:48px;height:48px" viewBox="0 0 48 48" fill="none" stroke="var(--tinta)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M24 5l5.6 12.2 13.4 1.6-9.9 9.2 2.6 13.2L24 34.6 12.3 41.2l2.6-13.2L5 18.8l13.4-1.6z" class="f-ceu"/></svg><div><b>Passaporte das Férias</b><span>Vinte carimbos para a criança pintar a cada ideia feita.</span></div></div>
+    <div class="item k-coral"><svg class="ic " style="width:48px;height:48px" viewBox="0 0 48 48" fill="none" stroke="var(--tinta)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M24 41C10 31 5 23 5 16a9.5 9.5 0 0 1 19-2a9.5 9.5 0 0 1 19 2c0 7-5 15-19 25z" class="f-coral"/></svg><div><b>"Nestas férias eu quero..."</b><span>A lista de desejos da família e o desenho do melhor dia.</span></div></div>
+    <div class="item k-amarelo"><svg class="ic " style="width:48px;height:48px" viewBox="0 0 48 48" fill="none" stroke="var(--tinta)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="20" cy="20" r="13" class="f-amarelo"/><path d="M30 30l13 13"/></svg><div><b>Bingo de viagem</b><span>Duas cartelas para a estrada e para o passeio.</span></div></div>
+  </div>
+</div></section>
+
+<section><div class="centro w"><span class="olho k-verde">Veja por dentro</span><h2>Páginas <em>de verdade</em> do pacote</h2></div>
+  <div class="rolo"><figure><img loading="lazy" src="img/f-casa.jpg" alt="40 ideias, separadas por tipo de dia" width="635" height="898"><figcaption>40 ideias, separadas por tipo de dia</figcaption></figure><figure><img loading="lazy" src="img/f-passaporte.jpg" alt="Passaporte das Férias para carimbar" width="635" height="898"><figcaption>Passaporte das Férias para carimbar</figcaption></figure><figure><img loading="lazy" src="img/f-planejador.jpg" alt="Planejador de 6 semanas" width="635" height="898"><figcaption>Planejador de 6 semanas</figcaption></figure><figure><img loading="lazy" src="img/f-bingo.jpg" alt="Bingo de viagem" width="635" height="898"><figcaption>Bingo de viagem</figcaption></figure></div>
+</section>
+
+<section style="padding-top:0"><div class="w">
+  <div class="nota"><h3>Para ficar claro</h3>
+  <p><b>O kit que você acabou de comprar está completo.</b> Não falta nenhuma parte dele e você não precisa deste pacote para fazer o desafio de 30 dias.</p>
+  <p>O pacote de férias é um material diferente: nenhuma das 40 ideias repete as brincadeiras do kit. Ele serve para os dias em que a rotina muda. Um pouco mais de tela nas férias é normal, e o pacote fala disso sem cobrança.</p></div>
+</div></section>
+
+<section class="oferta"><div class="w">
+  <div class="caixa">
+    <h2>Bora Brincar nas Férias</h2>
+    <ul><li>40 ideias em 4 seções: casa, viagem, chuva e fim de semana</li><li>Planejador de 6 semanas</li><li>Passaporte das Férias com 20 carimbos</li><li>Lista de desejos da família</li><li>Bingo de viagem com 2 cartelas</li><li>10 páginas em PDF, colorido e econômico P&amp;B</li></ul>
+    <span class="preco"><small>R$</small>19<small>,90</small></span><p class="unico">pagamento único · sem mensalidade · Pix, cartão, Google Pay ou Apple Pay</p>
+    <a class="btn" data-passa href="https://COLOQUE-AQUI-O-LINK-DE-ACEITE-DO-UPSELL">Sim, quero por R$ 19,90</a>
+    <a class="nao" data-passa href="obrigado.html">Não, obrigada. Quero só o meu kit.</a>
+    <div class="selos"><span>Chega por e-mail</span><span>7 dias de garantia</span><span>Produto digital, sem frete</span></div>
+  </div>
+  <p class="micro centro" style="color:var(--tinta)">Para crianças de 4 a 8 anos, com um adulto por perto. A garantia de 7 dias vale para este pacote também.</p>
+</div></section>
+<footer><div class="w">
+  <p><b>Bora Brincar!</b> Menos telas. Mais infância.</p>
+  <p>Material educativo para organização de hábitos familiares. Não é tratamento nem diagnóstico e não substitui a orientação de pediatra, psicólogo ou outro profissional.</p>
+  <p>Produto digital: nenhum item físico é enviado. Suporte: <a href="mailto:contato@SEU-DOMINIO.com.br">contato@SEU-DOMINIO.com.br</a></p>
+  <p>NOME OU RAZÃO SOCIAL · CPF/CNPJ</p>
+  <p>Este site não é afiliado ao Facebook, ao Instagram ou à Meta Platforms, Inc.</p>
+</div></footer><script>(function(){var q=location.search.slice(1);if(q)document.querySelectorAll('[data-passa]').forEach(function(a){a.href+=(a.href.indexOf('?')<0?'?':'&')+q})})();</script></body></html>
