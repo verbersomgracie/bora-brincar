@@ -1,0 +1,140 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>5 atividades grátis para imprimir · Bora Brincar!</title>
+<meta name="description" content="Cinco atividades prontas para crianças de 4 a 8 anos: cartas de missão, colorir, labirinto, caça-palavras e cartas para a hora do tédio. Amostra grátis do kit Bora Brincar.">
+<link rel="preload" href="fonts/fredoka-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Fredoka;src:url(fonts/fredoka-latin.woff2) format("woff2");font-weight:400 700;font-display:swap}
+@font-face{font-family:Nunito;src:url(fonts/nunito-latin.woff2) format("woff2");font-weight:400 800;font-display:swap}
+:root{--papel:#FFF8EC;--branco:#fff;--tinta:#26332D;--suave:#5B6860;--linha:#E4D9C5;
+--laranja:#EC6F14;--laranja-f:#F58A2E;--laranja-c:#FFE6D0;--verde:#2F6B4F;--verde-f:#3F8A66;--verde-c:#DDF0E4;
+--amarelo:#B98200;--amarelo-f:#FFC93C;--amarelo-c:#FFF1C2;--ceu:#1F7FB5;--ceu-f:#62BCEA;--ceu-c:#DFF1FB;
+--coral:#D9455C;--coral-f:#F47A8C;--coral-c:#FDE2E6;--lilas:#6A57D1;--lilas-f:#9C8DEE;--lilas-c:#EAE6FC}
+.k-laranja{--c:var(--laranja);--cf:var(--laranja-f);--cc:var(--laranja-c)}.f-laranja{fill:var(--laranja-f)}.k-verde{--c:var(--verde);--cf:var(--verde-f);--cc:var(--verde-c)}.f-verde{fill:var(--verde-f)}.k-amarelo{--c:var(--amarelo);--cf:var(--amarelo-f);--cc:var(--amarelo-c)}.f-amarelo{fill:var(--amarelo-f)}.k-ceu{--c:var(--ceu);--cf:var(--ceu-f);--cc:var(--ceu-c)}.f-ceu{fill:var(--ceu-f)}.k-coral{--c:var(--coral);--cf:var(--coral-f);--cc:var(--coral-c)}.f-coral{fill:var(--coral-f)}.k-lilas{--c:var(--lilas);--cf:var(--lilas-f);--cc:var(--lilas-c)}.f-lilas{fill:var(--lilas-f)}
+*{box-sizing:border-box}
+body{margin:0;font-family:Nunito,system-ui,Arial,sans-serif;font-size:17px;line-height:1.5;color:var(--tinta);background:var(--papel);font-weight:500}
+h1,h2,h3{font-family:Fredoka,Nunito,sans-serif;font-weight:600;line-height:1.1;margin:0}
+img{max-width:100%;height:auto;display:block}p{margin:0 0 14px}b{font-weight:800}
+.w{max-width:1000px;margin:0 auto;padding:0 20px}
+.aviso{background:var(--verde);color:#fff;text-align:center;font-size:13.5px;font-weight:700;padding:7px 12px}
+.logo{font-family:Fredoka;font-weight:700;white-space:nowrap;display:inline-block;line-height:1;font-size:27px}
+.logo i{font-style:normal;display:inline-block;color:var(--lc,var(--tinta))}.logo .esp{width:.28em}
+section{padding:46px 0}.centro{text-align:center}
+.olho{display:inline-block;font-family:Fredoka;font-weight:600;font-size:13px;letter-spacing:.8px;text-transform:uppercase;color:#fff;background:var(--cf,var(--laranja-f));border-radius:99px;padding:5px 16px;margin-bottom:12px}
+h1{font-size:clamp(30px,6vw,48px);margin:12px 0 14px}h1 em,h2 em{font-style:normal;color:var(--laranja)}
+h2{font-size:clamp(25px,5vw,36px);color:var(--verde);margin-bottom:12px}
+.lead{font-size:19px;font-weight:600;max-width:680px}.centro .lead{margin-left:auto;margin-right:auto}
+.btn{display:inline-block;font-family:Fredoka;font-weight:600;font-size:20px;color:#fff;background:var(--verde-f);border:2.5px solid var(--tinta);border-radius:99px;padding:15px 28px;text-decoration:none;box-shadow:4px 4px 0 var(--tinta);text-align:center;cursor:pointer;transition:transform .12s,box-shadow .12s;width:100%;max-width:460px}
+.btn:hover,.btn:active{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--tinta)}
+.btn.sec{background:var(--branco);color:var(--tinta);font-size:17px;padding:11px 22px;box-shadow:3px 3px 0 var(--tinta)}
+.micro{font-size:14px;color:var(--suave);font-weight:700;margin:12px 0 0}
+.hero{padding:28px 0 44px;overflow:hidden}
+.hero .g{display:grid;grid-template-columns:1.05fr .95fr;gap:36px;align-items:center}
+.leque{position:relative;height:430px}
+.leque img{position:absolute;width:56%;border:2.5px solid var(--tinta);border-radius:12px;box-shadow:6px 6px 0 var(--tinta);background:#fff}
+.leque img:nth-child(1){left:0;top:44px;transform:rotate(-8deg)}
+.leque img:nth-child(2){right:0;top:20px;transform:rotate(7deg)}
+.leque img:nth-child(3){left:22%;top:60px;transform:rotate(-1deg);z-index:2}
+.leque .pipa{position:absolute;width:86px;right:-6px;top:-22px;z-index:3;transform:rotate(14deg)}
+.pedido{background:var(--branco);border:2.5px solid var(--tinta);border-radius:22px;box-shadow:5px 5px 0 var(--tinta);padding:20px;margin-top:20px;max-width:500px}
+.pedido label.c{display:block;font-family:Fredoka;font-weight:600;font-size:16px;margin-bottom:6px}
+.pedido input[type=email]{width:100%;font:inherit;font-weight:700;padding:13px 16px;border:2.5px solid var(--tinta);border-radius:14px;background:var(--papel);margin-bottom:12px}
+.pedido .aceite{display:flex;gap:10px;align-items:flex-start;font-size:14.5px;font-weight:700;line-height:1.35;margin-bottom:14px;cursor:pointer}
+.pedido .aceite input{flex:none;width:22px;height:22px;margin:0;accent-color:var(--verde)}
+.pedido .lgpd{font-size:13px;color:var(--suave);font-weight:700;margin:12px 0 0;line-height:1.4}
+.pedido .lgpd a{color:var(--tinta)}
+.hp{position:absolute;left:-9999px}
+.faixa{background:var(--branco);border-top:2.5px solid var(--tinta);border-bottom:2.5px solid var(--tinta)}
+.itens{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px;text-align:left}
+.item{display:flex;gap:14px;align-items:center;background:var(--cc);border:2px solid var(--c);border-radius:18px;padding:14px 16px}
+.item svg{flex:none}.item b{font-family:Fredoka;font-weight:600;font-size:18.5px;display:block;line-height:1.15}.item span{font-size:15px;line-height:1.35;display:block}
+.gal{background:var(--verde);color:#fff;padding-bottom:36px}.gal h2{color:#fff}.gal h2 em{color:var(--amarelo-f)}
+.rolo{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:10px 20px 20px;margin-top:16px;-webkit-overflow-scrolling:touch}
+.rolo figure{flex:none;width:min(70vw,280px);margin:0;scroll-snap-align:center}
+.rolo img{border-radius:12px;border:2.5px solid var(--tinta);background:#fff;width:100%}
+.rolo figcaption{font-weight:800;font-size:14.5px;text-align:center;margin-top:8px}
+.arraste{text-align:center;font-size:13.5px;font-weight:800;opacity:.85;margin:0}
+.nota{background:var(--amarelo-c);border:2.5px solid var(--tinta);border-radius:22px;padding:22px 24px;box-shadow:5px 5px 0 var(--tinta);max-width:780px;margin:0 auto;text-align:left}
+.nota h3{font-size:23px;margin-bottom:8px}.nota p:last-child{margin:0}
+details{background:var(--branco);border:2px solid var(--tinta);border-radius:16px;margin-bottom:10px;padding:0 18px;text-align:left}
+summary{font-family:Fredoka;font-weight:600;font-size:18.5px;padding:15px 30px 15px 0;cursor:pointer;list-style:none;position:relative}
+summary::-webkit-details-marker{display:none}summary::after{content:"+";position:absolute;right:0;top:9px;font-size:28px;color:var(--laranja)}
+details[open] summary::after{content:"–"}details p{padding-bottom:16px;margin:0}
+.faq .w{max-width:780px}
+.ok{background:var(--verde);color:#fff;text-align:center;font-size:15px;font-weight:800;padding:10px 14px}
+.baixar{display:flex;flex-direction:column;align-items:center;gap:14px;margin-top:22px}
+.passo{background:var(--branco);border:2.5px solid var(--tinta);border-radius:22px;padding:20px;display:flex;gap:16px;align-items:flex-start;text-align:left;margin-bottom:14px}
+.passo .n{flex:none;font-family:Fredoka;font-weight:700;font-size:24px;width:46px;height:46px;border-radius:50%;background:var(--cf);border:2.5px solid var(--tinta);display:flex;align-items:center;justify-content:center}
+.passo h3{font-size:20px;margin-bottom:5px}.passo p{margin:0;font-size:16px}
+.oferta{background:var(--laranja-f)}
+.caixa{background:var(--papel);border:3px solid var(--tinta);border-radius:28px;box-shadow:8px 8px 0 var(--tinta);max-width:620px;margin:0 auto;padding:28px 24px;text-align:center}
+.caixa ul{list-style:none;padding:0;margin:16px 0;text-align:left}
+.caixa li{padding:8px 0 8px 34px;position:relative;border-bottom:1.5px dashed var(--linha);font-weight:700}
+.caixa li::before{content:"✓";position:absolute;left:0;top:7px;width:23px;height:23px;border-radius:50%;background:var(--verde-f);color:#fff;font-weight:800;font-size:14px;display:flex;align-items:center;justify-content:center}
+.preco{font-family:Fredoka;font-weight:700;font-size:56px;line-height:1;color:var(--tinta);display:block}.preco small{font-size:.42em;vertical-align:top;margin:0 2px;position:relative;top:.25em}
+.unico{font-weight:800;color:var(--suave);font-size:14.5px;margin:4px 0 16px}
+footer{background:var(--tinta);color:#D8DED9;font-size:13.5px;padding:28px 0;text-align:center;line-height:1.6}
+footer a{color:#fff}footer p{max-width:760px;margin:0 auto 10px}
+@media(max-width:820px){section{padding:38px 0}.hero{padding-top:20px}.hero .g{grid-template-columns:1fr;gap:10px}
+ .leque{height:92vw;max-height:450px;margin:24px auto 0;width:100%;max-width:430px}.leque .pipa{width:62px;right:0;top:-10px}
+ .itens{grid-template-columns:1fr}.pedido{max-width:none}.caixa{padding:24px 18px;box-shadow:5px 5px 0 var(--tinta)}.preco{font-size:50px}}
+</style></head><body>
+<div class="aviso">Amostra grátis · PDF para baixar e imprimir · para crianças de 4 a 8 anos</div>
+
+<header class="hero"><div class="w g">
+  <div>
+    <span class="logo "><i style="--lc:var(--laranja);transform:rotate(-5deg)">B</i><i style="--lc:var(--amarelo);transform:rotate(4deg)">o</i><i style="--lc:var(--coral);transform:rotate(-3deg)">r</i><i style="--lc:var(--ceu);transform:rotate(5deg)">a</i><i class="esp"></i><i style="--lc:var(--verde);transform:rotate(-4deg)">B</i><i style="--lc:var(--laranja);transform:rotate(3deg)">r</i><i style="--lc:var(--coral);transform:rotate(-5deg)">i</i><i style="--lc:var(--amarelo);transform:rotate(4deg)">n</i><i style="--lc:var(--ceu);transform:rotate(-3deg)">c</i><i style="--lc:var(--verde);transform:rotate(5deg)">a</i><i style="--lc:var(--laranja);transform:rotate(-4deg)">r</i><i style="--lc:var(--coral);transform:rotate(6deg)">!</i></span>
+    <h1>5 atividades prontas para a próxima vez que ele disser <em>"não tem nada pra fazer".</em></h1>
+    <p class="lead">Baixe, imprima e use hoje. São páginas de verdade do kit Bora Brincar, para você ver se o material combina com a sua casa.</p>
+    <div class="pedido"><a class="btn" data-passa href="amostra-obrigado.html">Baixar as 5 atividades</a>
+    <p class="lgpd">Sem cadastro: o download abre na página seguinte. Não pedimos nenhum dado seu nem da criança.</p></div>
+  </div>
+  <div class="leque"><img src="img/a-colorir.jpg" alt="Página para colorir: a Pipa nas nuvens" width="635" height="898"><img src="img/a-tedio.jpg" alt="Cartas Tô Entediado" width="635" height="898"><img src="img/a-missao.jpg" alt="Cartas de missão dos dias 1 e 2" width="635" height="898"><svg class="pipa " viewBox="0 0 120 178" fill="none" stroke="var(--tinta)" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M60 128q-16 11 -3 22q13 10 -1 22" />
+  <path d="M52 143l-11 -5l2 11zM52 143l10 6l-1 -11z" fill="var(--coral-f)"/>
+  <path d="M59 163l-11 -3l3 10zM59 163l11 4l-3 -10z" fill="var(--ceu-f)"/>
+  <path d="M60 6L12 62H60z" fill="var(--laranja-f)"/><path d="M60 6L108 62H60z" fill="var(--amarelo-f)"/>
+  <path d="M12 62L60 128V62z" fill="var(--amarelo-f)"/><path d="M108 62L60 128V62z" fill="var(--laranja-f)"/>
+  <path d="M60 6L108 62L60 128L12 62z"/>
+  <circle cx="47" cy="53" r="4.6" fill="var(--tinta)" stroke="none"/><circle cx="73" cy="53" r="4.6" fill="var(--tinta)" stroke="none"/><circle cx="48.6" cy="51.4" r="1.5" fill="#fff" stroke="none"/><circle cx="74.6" cy="51.4" r="1.5" fill="#fff" stroke="none"/>
+  <path d="M51 68q9 9 18 0" />
+  <circle cx="37" cy="64" r="4.5" fill="var(--coral-f)" stroke="none" opacity=".75"/><circle cx="83" cy="64" r="4.5" fill="var(--coral-f)" stroke="none" opacity=".75"/>
+</svg></div>
+</div></header>
+
+<section class="faixa"><div class="w centro">
+  <span class="olho k-laranja">O que vem na amostra</span>
+  <h2>Cinco atividades, <em>oito páginas</em></h2>
+  <p class="lead">Um pouco de cada parte do kit, com uma página de orientação para o adulto.</p>
+  <div class="itens"><div class="item k-amarelo"><svg class="ic " style="width:48px;height:48px" viewBox="0 0 48 48" fill="none" stroke="var(--tinta)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M24 5l5.6 12.2 13.4 1.6-9.9 9.2 2.6 13.2L24 34.6 12.3 41.2l2.6-13.2L5 18.8l13.4-1.6z" class="f-amarelo"/></svg><div><b>Cartas de missão dos dias 1 e 2</b><span>Duas brincadeiras guiadas, de 10 a 20 minutos, só com papel e lápis.</span></div></div><div class="item k-coral"><svg class="ic " style="width:48px;height:48px" viewBox="0 0 48 48" fill="none" stroke="var(--tinta)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M30 6l12 12-17 15-10-10z" class="f-coral"/><path d="M15 23c-9 2-6 12-11 19c8 2 19-1 21-9"/></svg><div><b>Para colorir: a Pipa nas nuvens</b><span>A criança faz sozinha, perto de você.</span></div></div><div class="item k-ceu"><svg class="ic " style="width:48px;height:48px" viewBox="0 0 48 48" fill="none" stroke="var(--tinta)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 18q7-9 13 0t13 0t14 0M4 32q7-9 13 0t13 0t14 0"/></svg><div><b>Labirinto, nível fácil</b><span>Para os menores começarem sem frustração.</span></div></div><div class="item k-amarelo"><svg class="ic " style="width:48px;height:48px" viewBox="0 0 48 48" fill="none" stroke="var(--tinta)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="20" cy="20" r="13" class="f-amarelo"/><path d="M30 30l13 13"/></svg><div><b>Caça-palavras: brincadeiras</b><span>Sete palavras, deitadas ou em pé.</span></div></div><div class="item k-laranja"><svg class="ic " style="width:48px;height:48px" viewBox="0 0 48 48" fill="none" stroke="var(--tinta)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="7" width="34" height="34" rx="7" class="f-laranja"/><g fill="var(--tinta)" stroke="none"><circle cx="16" cy="16" r="2.6"/><circle cx="32" cy="16" r="2.6"/><circle cx="24" cy="24" r="2.6"/><circle cx="16" cy="32" r="2.6"/><circle cx="32" cy="32" r="2.6"/></g></svg><div><b>8 cartas "Tô Entediado"</b><span>Para sortear quando ela disser que não tem nada para fazer.</span></div></div>
+  <div class="item k-verde"><svg class="ic " style="width:48px;height:48px" viewBox="0 0 48 48" fill="none" stroke="var(--tinta)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M24 12c-5-4-12-5-19-4v29c7-1 14 0 19 4c5-4 12-5 19-4V8c-7-1-14 0-19 4z" class="f-verde"/><path d="M24 12v29"/></svg><div><b>Página do adulto</b><span>Como oferecer cada atividade e o que fazer se a criança não quiser.</span></div></div></div>
+</div></section>
+
+<section class="gal"><div class="w centro">
+  <span class="olho k-amarelo" style="color:var(--tinta)">Veja antes de baixar</span>
+  <h2>As páginas <em>que você vai receber</em></h2>
+</div>
+  <div class="rolo"><figure><img loading="lazy" src="img/a-missao.jpg" alt="Cartas de missão dos dias 1 e 2" width="635" height="898"><figcaption>Cartas de missão dos dias 1 e 2</figcaption></figure><figure><img loading="lazy" src="img/a-colorir.jpg" alt="Para colorir: a Pipa nas nuvens" width="635" height="898"><figcaption>Para colorir: a Pipa nas nuvens</figcaption></figure><figure><img loading="lazy" src="img/a-labirinto.jpg" alt="Labirinto, nível fácil" width="635" height="898"><figcaption>Labirinto, nível fácil</figcaption></figure><figure><img loading="lazy" src="img/a-caca.jpg" alt="Caça-palavras: brincadeiras" width="635" height="898"><figcaption>Caça-palavras: brincadeiras</figcaption></figure><figure><img loading="lazy" src="img/a-tedio.jpg" alt="8 cartas Tô Entediado" width="635" height="898"><figcaption>8 cartas "Tô Entediado"</figcaption></figure></div>
+  <p class="arraste">← arraste para o lado para ver mais →</p>
+</section>
+
+<section><div class="w">
+  <div class="nota"><h3>Para ficar claro</h3>
+  <p>A tela faz parte da rotina, e tudo bem. Acompanhar o que a criança assiste e ter o que oferecer fora dela ajuda a equilibrar o dia. Estas cinco atividades são um jeito de começar.</p>
+  <p><b>Esta é a amostra de um kit pago.</b> Depois do download você vê o Bora Brincar completo, que custa R$ 29,90 em pagamento único. Você não precisa comprar para usar a amostra.</p></div>
+</div></section>
+
+<section class="faq" style="padding-top:0"><div class="w">
+  <div class="centro"><span class="olho k-lilas">Dúvidas comuns</span><h2>Perguntas <em>frequentes</em></h2></div>
+  <div style="margin-top:22px"><details><summary>É grátis mesmo?</summary><p>É. Você baixa as 5 atividades sem pagar nada e sem informar cartão. Elas são suas, comprando o kit ou não.</p></details><details><summary>Para que idade serve?</summary><p>Para crianças de 4 a 8 anos, com um adulto por perto. As cartas de missão trazem uma dica para os menores e outra para os maiores.</p></details><details><summary>Preciso imprimir?</summary><p>As páginas de colorir, labirinto e caça-palavras pedem impressão. As cartas de missão dá para ler no celular. Tudo vem também numa versão econômica em preto e branco.</p></details><details><summary>Isso é uma amostra de quê?</summary><p>Do Bora Brincar, um kit digital de 82 páginas com um desafio de 30 dias para a família reduzir a tela aos poucos. Ele custa R$ 29,90, em pagamento único. Você conhece o kit na página seguinte, se quiser.</p></details><details><summary>É um tratamento para o uso de telas?</summary><p>Não. É um material educativo com brincadeiras e atividades. Não avalia a criança, não trata nenhuma condição e não substitui pediatra, psicólogo ou escola.</p></details></div>
+</div></section>
+<footer><div class="w">
+  <p><b>Bora Brincar!</b> Menos telas. Mais infância.</p>
+  <p>Material educativo para organização de hábitos familiares. Não é tratamento nem diagnóstico e não substitui a orientação de pediatra, psicólogo ou outro profissional.</p>
+  <p>Produto digital: nenhum item físico é enviado. Suporte: <a href="mailto:contato@SEU-DOMINIO.com.br">contato@SEU-DOMINIO.com.br</a></p>
+  <p>NOME OU RAZÃO SOCIAL · CPF/CNPJ</p>
+  <p>Este site não é afiliado ao Facebook, ao Instagram ou à Meta Platforms, Inc.</p>
+</div></footer>
+<script>(function(){var q=location.search.slice(1);if(q)document.querySelectorAll('[data-passa]').forEach(function(a){a.href+=(a.href.indexOf('?')<0?'?':'&')+q})})();
+</script>
+</body></html>
